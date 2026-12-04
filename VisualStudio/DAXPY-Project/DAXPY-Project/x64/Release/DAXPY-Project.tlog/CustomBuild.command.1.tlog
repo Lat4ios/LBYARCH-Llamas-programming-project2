@@ -1,0 +1,2 @@
+^D:\ACADS\LBYARCH\DUO PROJECT\DAXPY-PROJECT\DAXPY_ASM.ASM
+"D:\SASM\NASM\nasm.exe" -f win64 "D:\Acads\LBYARCH\Duo project\DAXPY-Project\daxpy_asm.asm" -o "DAXPY-Project\x64\Release\daxpy_asm.obj"

@@ -1,0 +1,5 @@
+﻿  Assembling DAXPY x86-64
+  daxpy_c.c
+  main.c
+  Generating Code...
+  DAXPY-Project.vcxproj -> D:\Acads\LBYARCH\Duo project\VisualStudio\DAXPY-Project\x64\Debug\DAXPY-Project.exe

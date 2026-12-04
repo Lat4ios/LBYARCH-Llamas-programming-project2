@@ -1,0 +1,8 @@
+﻿  Assembling DAXPY x86-64
+  daxpy_c.c
+  main.c
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 12 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  DAXPY-Project.vcxproj -> D:\Acads\LBYARCH\Duo project\VisualStudio\DAXPY-Project\x64\Release\DAXPY-Project.exe
